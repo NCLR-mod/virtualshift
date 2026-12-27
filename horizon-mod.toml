@@ -1,0 +1,13 @@
+id = "virtualshift"
+name = "虚拟 Shift 键"
+version = "0.2.0"
+description = "只在背包和工作台界面显示虚拟 Shift 键：开启后点击槽位等同原版 Shift 左键（快速移动/一键合成），关闭界面自动复位。"
+authors = ["ranrui151"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "e75728f2aae2c7e249453e1c825ffe579298c3b59ac58eacf9b32765423638eef5d5cb12d38f61263573013b776e3a8790f0dd64c3c85d78a75c14049089066a"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
